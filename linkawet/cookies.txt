@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.w3.org	TRUE	/	FALSE	1999999999	__cf_bm	Wfl.izxRRp96ZSAWJwjVLx.6r6UgPiXAgVbwKG73oe4-1753329017-1.0.1.1-THURRjbq_kM5p75ibl850NxkoCashwKOo9RH2_aiqDXVmPts9uRamYAXTp82FMvmQuGL3ZIDm89OR_x1uri59YcPNYZaGEMJrfSlIrXkM2k
+www.w3.org	TRUE	/	FALSE	1999999999	SameSite	None
+
